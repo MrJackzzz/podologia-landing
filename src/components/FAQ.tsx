@@ -59,7 +59,7 @@ export default function FAQ() {
           <span className="text-sm font-semibold text-primary uppercase tracking-widest">FAQ</span>
           <h2 className="section-title mt-3">Preguntas Frecuentes</h2>
           <p className="section-subtitle">
-            Resolvemos tus dudas antes de tu primera visita.
+            Respondo las dudas más comunes para que te sientas tranquila antes de tu visita.
           </p>
         </motion.div>
 

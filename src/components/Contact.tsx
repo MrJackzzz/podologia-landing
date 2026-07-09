@@ -12,8 +12,8 @@ const contactInfo = [
   {
     icon: MapPin,
     label: 'Dirección',
-    value: 'Av. Corrientes 1234, CABA',
-    href: 'https://maps.google.com',
+    value: 'Consultar por WhatsApp',
+    href: 'https://wa.me/5491123456789',
     target: '_blank',
   },
   {
@@ -24,7 +24,7 @@ const contactInfo = [
   {
     icon: 'Instagram',
     label: 'Instagram',
-    value: '@podologiaintegral',
+    value: '@silviamendoza.pies',
     href: 'https://instagram.com',
     target: '_blank',
   },
@@ -84,9 +84,9 @@ export default function Contact() {
           className="text-center mb-16"
         >
           <span className="text-sm font-semibold text-primary uppercase tracking-widest">Contacto</span>
-          <h2 className="section-title mt-3">Estamos Para Ayudarte</h2>
+          <h2 className="section-title mt-3">Hablemos, Agenda tu Turno</h2>
           <p className="section-subtitle">
-            Agendá tu consulta o consultanos cualquier duda. Te responderemos a la brevedad.
+            Consultame por WhatsApp sin compromiso. Te respondo personalmente y coordinamos el día que mejor te quede.
           </p>
         </motion.div>
 
@@ -129,7 +129,7 @@ export default function Contact() {
               allowFullScreen
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="Ubicación del consultorio"
+              title="Ubicación"
               aria-label="Mapa de ubicación"
             />
           </motion.div>

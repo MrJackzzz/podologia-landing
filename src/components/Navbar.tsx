@@ -31,7 +31,7 @@ export default function Navbar() {
     >
       <div className="section-container flex items-center justify-between py-4 md:py-5">
         <a href="#inicio" className="font-display text-xl md:text-2xl font-bold text-primary">
-          Podología<span className="text-dark">Integral</span>
+          Silvia<span className="text-dark">Mendoza</span>
         </a>
 
         <button

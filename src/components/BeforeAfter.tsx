@@ -100,10 +100,10 @@ export default function BeforeAfter() {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <span className="text-sm font-semibold text-primary uppercase tracking-widest">Resultados Reales</span>
+          <span className="text-sm font-semibold text-primary uppercase tracking-widest">Resultados</span>
           <h2 className="section-title mt-3">Antes y Después</h2>
           <p className="section-subtitle">
-            Resultados comprobables de nuestros tratamientos. La calidad de nuestro trabajo habla por sí sola.
+            El cuidado y la higiene marcan la diferencia. Resultados reales de mi trabajo.
           </p>
         </motion.div>
 

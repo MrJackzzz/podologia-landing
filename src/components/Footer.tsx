@@ -19,11 +19,11 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
           <div>
             <h3 className="font-display text-xl font-bold text-primary mb-4">
-              Podología<span className="text-white">Integral</span>
+              Silvia<span className="text-white">Mendoza</span>
             </h3>
             <p className="text-gray-400 text-sm leading-relaxed">
-              Centro de podología profesional dedicado al cuidado integral de tus pies 
-              con técnicas avanzadas y atención personalizada.
+              Atención personalizada para el cuidado, higiene y mantenimiento de tus pies. 
+              Trato cercano, profesional y resultados que se notan.
             </p>
           </div>
 
@@ -79,7 +79,7 @@ export default function Footer() {
 
         <div className="mt-10 pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
           <p className="text-xs text-gray-500">
-            &copy; {currentYear} PodologíaIntegral. Todos los derechos reservados.
+            &copy; {currentYear} Silvia Mendoza. Todos los derechos reservados.
           </p>
           <p className="text-xs text-gray-500">
             Desarrollado por{' '}

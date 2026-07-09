@@ -28,7 +28,7 @@ function TestimonialCard({ testimonial, index }: { testimonial: typeof testimoni
         </div>
         <div>
           <p className="font-semibold text-dark text-sm">{testimonial.name}</p>
-          <p className="text-xs text-gray">Paciente verificada</p>
+          <p className="text-xs text-gray">Cliente</p>
         </div>
       </div>
     </motion.article>
@@ -46,9 +46,9 @@ export default function Testimonials() {
           className="text-center mb-16"
         >
           <span className="text-sm font-semibold text-primary uppercase tracking-widest">Testimonios</span>
-          <h2 className="section-title mt-3">Lo Que Dicen Nuestros Pacientes</h2>
+          <h2 className="section-title mt-3">Lo Que Dicen Mis Clientes</h2>
           <p className="section-subtitle">
-            La satisfacción de nuestros pacientes es nuestro mejor respaldo.
+            La confianza y la satisfacción de quienes confían en mí es lo que más valoro.
           </p>
         </motion.div>
 

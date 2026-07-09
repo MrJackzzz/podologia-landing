@@ -13,6 +13,7 @@ export interface BeforeAfter {
 
 export interface Video {
   id: number
+  type: 'youtube' | 'upload'
   src: string
   thumbnail: string
   title: string
@@ -22,8 +23,6 @@ export interface GalleryImage {
   id: number
   src: string
   alt: string
-  width: number
-  height: number
 }
 
 export interface Testimonial {

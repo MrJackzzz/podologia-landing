@@ -1,10 +1,10 @@
 import { motion } from 'framer-motion'
-import { Stethoscope, Scissors, Heart, Shield, Wand2, UserCheck } from 'lucide-react'
+import { Sparkles, Scissors, Droplets, Feather, HeartHandshake, User } from 'lucide-react'
 import { services } from '../data'
 import type { Service } from '../types'
 
 const iconMap: Record<string, React.ElementType> = {
-  Stethoscope, Scissors, Heart, Shield, Wand2, UserCheck,
+  Sparkles, Scissors, Droplets, Feather, HeartHandshake, User,
 }
 
 function ServiceCard({ service, index }: { service: Service; index: number }) {
@@ -37,10 +37,10 @@ export default function Services() {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <span className="text-sm font-semibold text-primary uppercase tracking-widest">Nuestros Servicios</span>
-          <h2 className="section-title mt-3">Cuidado Integral para tus Pies</h2>
+          <span className="text-sm font-semibold text-primary uppercase tracking-widest">Mis Servicios</span>
+          <h2 className="section-title mt-3">Cuidado Personalizado para tus Pies</h2>
           <p className="section-subtitle">
-            Ofrecemos tratamientos avanzados con la más alta calidad profesional para cada necesidad.
+            Cada servicio está pensado para brindarte higiene, comodidad y bienestar con un trato cercano y profesional.
           </p>
         </motion.div>
 
